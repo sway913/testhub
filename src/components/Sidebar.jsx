@@ -4,9 +4,9 @@ import { Home, Compass, Library, Mic, CreditCard, Settings, Code, LogIn, Chevron
 
 const MAIN_NAV_ITEMS = [
   { icon: Home, label: 'Home', path: '/' },
-  { icon: Library, label: 'Library', path: '#' },
+  { icon: Library, label: 'Library', path: '/library' },
   { icon: Compass, label: 'Explore', path: '/explore' },
-  { icon: Mic, label: 'Voice Cloning', path: '#' },
+  { icon: Mic, label: 'Voice Cloning', path: '/voice-cloning' },
 ];
 
 const BOTTOM_NAV_ITEMS = [

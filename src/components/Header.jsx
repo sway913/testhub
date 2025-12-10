@@ -35,9 +35,9 @@ export default function Header() {
         <div className="container md-hidden" style={{ padding: '1rem 0', borderTop: '1px solid #f3f4f6', marginTop: '1rem', backgroundColor: 'white' }}>
            <ul style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
             <li><Link to="/" onClick={() => setIsMenuOpen(false)}>Home</Link></li>
-            <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Library</Link></li>
+            <li><Link to="/library" onClick={() => setIsMenuOpen(false)}>Library</Link></li>
             <li><Link to="/explore" onClick={() => setIsMenuOpen(false)}>Explore</Link></li>
-            <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Voice Cloning</Link></li>
+            <li><Link to="/voice-cloning" onClick={() => setIsMenuOpen(false)}>Voice Cloning</Link></li>
             <li><Link to="/pricing" onClick={() => setIsMenuOpen(false)}>Pricing</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>API & MCP</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Settings</Link></li>
