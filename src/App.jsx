@@ -8,6 +8,7 @@ import Explore from './pages/Explore';
 import Pricing from './pages/Pricing';
 import Library from './pages/Library';
 import VoiceCloning from './pages/VoiceCloning';
+import SignIn from './pages/SignIn';
 
 function App() {
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
@@ -39,6 +40,7 @@ function App() {
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/library" element={<Library />} />
             <Route path="/voice-cloning" element={<VoiceCloning />} />
+            <Route path="/signin" element={<SignIn />} />
           </Routes>
         </main>
         
@@ -56,6 +58,7 @@ function App() {
               <Route path="/pricing" element={<Pricing />} />
               <Route path="/library" element={<Library />} />
               <Route path="/voice-cloning" element={<VoiceCloning />} />
+              <Route path="/signin" element={<SignIn />} />
             </Routes>
           </main>
           <Footer />

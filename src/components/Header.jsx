@@ -17,7 +17,7 @@ export default function Header() {
         <div className="hidden md-block"></div>
 
         <div className="flex items-center gap-4">
-           <Link to="#" className="text-primary hidden md-block">Sign In</Link>
+           <Link to="/signin" className="text-primary hidden md-block">Sign In</Link>
            <button className="bg-primary rounded px-4 py-2 text-white">Get Started</button>
            
            {/* Mobile Menu Toggle */}
@@ -41,7 +41,7 @@ export default function Header() {
             <li><Link to="/pricing" onClick={() => setIsMenuOpen(false)}>Pricing</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>API & MCP</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Settings</Link></li>
-             <li><Link to="#" className="text-primary" onClick={() => setIsMenuOpen(false)}>Sign In</Link></li>
+             <li><Link to="/signin" className="text-primary" onClick={() => setIsMenuOpen(false)}>Sign In</Link></li>
            </ul>
         </div>
       )}

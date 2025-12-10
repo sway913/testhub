@@ -136,7 +136,7 @@ export default function Sidebar({ isCollapsed, toggleSidebar }) {
         </nav>
 
         <div style={{ borderTop: '1px solid #e5e7eb', paddingTop: '1rem' }}>
-          <Link to="#" style={{
+          <Link to="/signin" style={{
             display: 'flex',
             alignItems: 'center',
             gap: isCollapsed ? '0' : '0.75rem',
