@@ -38,7 +38,7 @@ export default function Header() {
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Library</Link></li>
             <li><Link to="/explore" onClick={() => setIsMenuOpen(false)}>Explore</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Voice Cloning</Link></li>
-            <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Pricing</Link></li>
+            <li><Link to="/pricing" onClick={() => setIsMenuOpen(false)}>Pricing</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>API & MCP</Link></li>
             <li><Link to="#" onClick={() => setIsMenuOpen(false)}>Settings</Link></li>
              <li><Link to="#" className="text-primary" onClick={() => setIsMenuOpen(false)}>Sign In</Link></li>

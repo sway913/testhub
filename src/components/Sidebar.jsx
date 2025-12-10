@@ -10,7 +10,7 @@ const MAIN_NAV_ITEMS = [
 ];
 
 const BOTTOM_NAV_ITEMS = [
-  { icon: CreditCard, label: 'Pricing', path: '#' },
+  { icon: CreditCard, label: 'Pricing', path: '/pricing' },
   { icon: Code, label: 'API & MCP', path: '#' },
   { icon: Settings, label: 'Settings', path: '#' },
 ];
